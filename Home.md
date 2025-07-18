@@ -14,25 +14,25 @@ By the end of this series, you'll have created a fully functional Vulkan rendere
 
 The tutorial is organized into progressive chapters, each building upon the previous:
 
-### Introduction to Vulkan
+- ### Introduction to Vulkan
 
-### Project Setup
+- ### Project Setup
 
-### Renderloop
+- ### Renderloop
 
-### The Compute Pipeline
+- ### The Compute Pipeline
 
-### The ImGui
+- ### The ImGui
 
-### GPU Memory
+- ### GPU Memory
 
-### Graphics Pipeline
+- ### Graphics Pipeline
 
-### Scene Graph, Transforms and Camera
+- ### Scene Graph, Transforms and Camera
 
-### Textures and Materials
+- ### Textures and Materials
 
-### Physically Based Rendering
+- ### Physically Based Rendering
 
 ## Key Features
 
